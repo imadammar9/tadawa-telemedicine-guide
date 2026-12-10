@@ -232,6 +232,14 @@ button.tile:hover{transform:translateY(-2px);box-shadow:var(--shadow-3);border-c
 .end{display:grid;gap:12px;justify-items:start;width:100%}
 .end .logo{height:64px;width:auto;margin-bottom:8px}
 .end .big{font:700 clamp(38px,11.5vw,50px)/1.05 var(--font-lat);letter-spacing:-.01em;user-select:all;color:var(--white)}
+.end .ig{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;margin-top:4px;padding:10px 14px;border-radius:var(--r-lg);border:1px solid var(--border-on-brand);background:var(--fill-on-brand);color:var(--white);text-decoration:none;transition:background var(--fast) var(--ease),border-color var(--fast) var(--ease)}
+.end .ig:hover{background:var(--fill-on-brand-2);border-color:var(--white)}
+.end .ig>i:first-child{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:var(--r-md);background:var(--white);color:var(--teal);font-size:24px}
+.end .ig .t{flex:1;min-width:0;display:grid;line-height:1.4}
+.end .ig .t b{font-weight:600;font-size:16px}
+.end .ig .t small{font-size:13px;color:var(--on-brand-muted)}
+.end .ig .t .h{font:500 13px/1.5 var(--font-lat);direction:ltr;justify-self:start;opacity:.9}
+.end .ig>i:last-child{font-size:18px}
 .end .url{font:400 13px/1.5 var(--font-lat);letter-spacing:.3em;color:var(--white);text-decoration:none;direction:ltr}
 .qr{display:none;align-items:center;gap:12px;padding:10px 14px 10px 10px;border-radius:var(--r-lg);background:var(--white);border:1px solid var(--mist-200);font-size:13px;font-weight:500;color:var(--ink-600)}
 .qr img{width:76px;height:76px}
@@ -654,8 +662,8 @@ html,body{overscroll-behavior:none}
         <span class="eyebrow" data-t="cEyebrow">Visit us</span>
         <h2 data-t="cH">Clinic <em>locations</em></h2>
         <div class="clin">
-          <div class="cl"><span class="t"><b data-t="c1h">TADAWA Clinic, Khalidi</b><small><span data-t="c1c">Amman</span> · <span class="num">079 073 0275</span></small></span>
-            <a class="ib line" target="_blank" rel="noopener" aria-label="Open the map" data-t-aria="openMap" href="https://www.google.com/maps/place/Tadawa+Healthcare/@31.9497819,35.906163,739m/data=!3m2!1e3!4b1!4m6!3m5!1s0x151ca1a901ba8c4d:0xc83fd66b36885abd!8m2!3d31.9497819!4d35.906163!16s%2Fg%2F11z3b7nbvb"><i class="ph-fill ph-map-trifold"></i></a>
+          <div class="cl"><span class="t"><b data-t="c1h">TADAWA Clinic</b><small><span data-t="c1c">Amman</span> · <span class="num">079 073 0275</span></small></span>
+            <a class="ib line" target="_blank" rel="noopener" aria-label="Open the map" data-t-aria="openMap" href="https://maps.app.goo.gl/CYBaHXZHyNc1Go6N8"><i class="ph-fill ph-map-trifold"></i></a>
             <a class="ib fill" href="tel:+962790730275" aria-label="Call the clinic" data-t-aria="callClinic"><i class="ph-fill ph-phone"></i></a></div>
           <div class="cl"><span class="t"><b data-t="c2h">TADAWA Medical Center</b><small><span data-t="c2c">Al Tafileh</span> · <span class="num">079 338 1119</span></small></span>
             <a class="ib line" target="_blank" rel="noopener" aria-label="Open the map" data-t-aria="openMap" href="https://www.google.com/maps/place/Tadawa+Medical+Center+-+%D9%85%D8%B1%D9%83%D8%B2+%D8%AA%D8%AF%D9%88%D8%A7%D9%89+%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%E2%80%AD/@30.8427129,35.6452999,17z/data=!3m1!4b1!4m6!3m5!1s0x150395ae6ad2dec9:0x348797266d71f829!8m2!3d30.8427129!4d35.6478802!16s/g/11zblm53fh"><i class="ph-fill ph-map-trifold"></i></a>
@@ -678,6 +686,7 @@ html,body{overscroll-behavior:none}
             <a class="btn btn-inverse" href="tel:+962793226000"><i class="ph-fill ph-phone"></i><span data-t="callNow">Call us now</span></a>
             <button type="button" class="btn btn-onbrand" data-copy="079 322 6000"><i class="ph ph-copy"></i><span data-t="copyNum">Copy number</span></button>
           </div>
+          <a class="ig" href="https://www.instagram.com/tadawa.jo" target="_blank" rel="noopener"><i class="ph-fill ph-instagram-logo"></i><span class="t"><b data-t="igH">Follow us on Instagram</b><small data-t="igS">Many more health tips and information</small><span class="h">@tadawa.jo</span></span><i class="ph ph-arrow-up-right flip"></i></a>
           <a class="url" href="https://www.tadawa.com/" target="_blank" rel="noopener">www.tadawa.com</a>
           <h2 data-t="heroH1" style="margin-top:18px">Your personal doctor, wherever you are</h2>
         </div>
@@ -762,9 +771,10 @@ html,body{overscroll-behavior:none}
     n2p:'حمّلوا تطبيق تداوىٰ لإنشاء ملفكم الطبي وضمان جاهزيتكم لتلقي الرعاية.',
     faqH:'الأسئلة الشائعة', faqP:'إجابات سريعة عن أكثر الاستفسارات',
     cEyebrow:'زورونا', cH:'مواقع <em>العيادات</em>', cLead:'زوروا إحدى عياداتنا لتلقي العلاج الوجاهي.',
-    c1h:'عيادة تداوىٰ، الخالدي', c1c:'عمّان', c2h:'مركز تداوىٰ الطبي', c2c:'الطفيلة', c3h:'عيادة تداوىٰ الطبية', c3c:'إربد',
+    c1h:'عيادة تداوىٰ', c1c:'عمّان', c2h:'مركز تداوىٰ الطبي', c2c:'الطفيلة', c3h:'عيادة تداوىٰ الطبية', c3c:'إربد',
     callClinic:'اتصال مباشر بالعيادة', openMap:'فتح الموقع على الخريطة',
     fWho:'للتواصل مع تداوىٰ عبر رقم الموبايل',
+    igH:'تابعونا على إنستغرام', igS:'المزيد من النصائح والمعلومات الصحية',
     meter:'{n} من 3', meterDone:'أتممتم الخطوات الثلاث'
   };
   AR.st1h='حمّلوا التطبيق'; AR.st1p='نزّلوا تطبيق تداوىٰ على هاتفكم.'; AR.st2h='سجّلوا ملفكم الشخصي'; AR.st2p='أنشئوا حسابكم وملفكم الطبي.';
